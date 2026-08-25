@@ -1,128 +1,212 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Денис Губернаторов — Automation / AI / n8n</title>
-        <meta
-            name="description"
-            content="Автоматизирую ручные процессы на n8n, интегрирую внешние сервисы и внедряю AI-агентов."
-        />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link
-            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-            rel="stylesheet"
-        />
-        <link rel="stylesheet" href="style.css" />
-    </head>
-    <body>
-        <div class="page-bg"></div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Денис Губернаторов — разработчик прикладных систем и автоматизаций: n8n, API-интеграции, Java, Kotlin, PostgreSQL, Docker и Linux/VPS.">
+    <title>Денис Губернаторов — разработчик автоматизаций</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f8;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.2em;
+        }
+        .subtitle {
+            text-align: center;
+            margin: 0 0 10px;
+            color: #34495e;
+            font-size: 1.15em;
+        }
+        .contact {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #0066cc;
+            font-size: 1.1em;
+        }
+        .contact a {
+            color: #0066cc;
+            text-decoration: none;
+            margin: 0 8px;
+            font-weight: 500;
+        }
+        .contact a:hover {
+            text-decoration: underline;
+        }
+        h2 {
+            color: #34495e;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+        h2:first-child { margin-top: 0; }
+        p { margin: 10px 0; }
+        strong { color: #2c3e50; }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        ul li {
+            padding: 8px 0;
+            position: relative;
+            padding-left: 25px;
+        }
+        ul li:before {
+            content: "▸";
+            color: #3498db;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        .section { margin-bottom: 25px; }
+        .skills-group {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .project-link {
+            color: #27ae60;
+            font-weight: 500;
+        }
+        .project-link:hover {
+            text-decoration: underline;
+        }
+        .notice {
+            background: #f8f9fa;
+            border-left: 4px solid #3498db;
+            padding: 12px 15px;
+            border-radius: 4px;
+        }
+        @media (max-width: 600px) {
+            .container { padding: 20px; }
+            h1 { font-size: 1.8em; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
 
-        <main class="page">
-            <section class="hero card">
-                <div class="hero__content">
-                    <p class="eyebrow">Automation • AI • Integration</p>
-                    <h1>Автоматизирую ручные процессы и делаю их стабильнее, быстрее и прозрачнее.</h1>
-                    <p class="lead">
-                        Сочетаю опыт в развитии дилерских сетей и обучении менеджеров с глубокой технической экспертизой
-                        в разработке корпоративных приложений на Java и Android. Поэтому вижу задачу и со стороны
-                        бизнеса, и со стороны реализации.
-                    </p>
+    <h1>Денис Юрьевич Губернаторов</h1>
+    <p class="subtitle">Разработчик прикладных систем и автоматизаций</p>
+    <div class="contact">
+        <a href="mailto:dygubernatorov@gmail.com">dygubernatorov@gmail.com</a> |
+        <a href="https://t.me/dygubernatorov">Telegram: @dygubernatorov</a> |
+        <a href="https://github.com/DenisGubernatorov">GitHub</a><br>
+        <strong>Телефон:</strong> +7 (999) 523-35-05 |
+        <strong>Владимир, Россия</strong> |
+        Удалённо
+    </div>
 
-                    <div class="hero__actions">
-                        <a class="btn btn--primary" href="#contact">Связаться</a>
-                        <a class="btn btn--ghost" href="#case">Смотреть кейс</a>
-                    </div>
-                </div>
-            </section>
+    <div class="section">
+        <h2>О себе</h2>
+        <p>Разработчик прикладных систем. Работаю с Java и Kotlin, пользовательскими интерфейсами, данными, API и автоматизацией процессов на n8n.</p>
+        <p>Интересно собирать не отдельный экран, скрипт или workflow, а законченное решение: понять задачу и процесс, спроектировать структуру, связать интерфейс, данные и внешние сервисы, предусмотреть ошибки и сделать так, чтобы решение можно было дальше поддерживать и развивать.</p>
+        <p>До IT работал менеджером по развитию дилерской сети в нескольких компаниях федерального и регионального уровня: вникал в бизнес-процессы партнёров, обучал персонал дилеров и сопровождал внедрение новых продуктов и подходов в работе. Благодаря высшему педагогическому образованию умею объяснять технические решения понятным языком, учитывать сценарии пользователей и смотреть на задачу не только со стороны кода, но и с точки зрения её реального применения.</p>
+    </div>
 
-            <section class="grid">
-                <article class="card about">
-                    <h2>О себе</h2>
-                    <p>
-                        Я помогаю командам убирать ручную работу, снижать количество ошибок и превращать разрозненные
-                        сервисы в рабочие процессы. Работаю с n8n, внешними интеграциями и AI-агентами, когда это
-                        действительно дает пользу, а не просто выглядит модно.
-                    </p>
-                </article>
+    <div class="section">
+        <h2>Что могу сделать</h2>
+        <ul>
+            <li>Автоматизировать обработку заявок, заказов, статусов, документов и уведомлений на n8n</li>
+            <li>Связать через API веб-формы, базы данных, CRM, почту, мессенджеры и другие внешние сервисы</li>
+            <li>Собрать Telegram-бота или внутренний интерфейс для сотрудников</li>
+            <li>Настроить генерацию PDF, обработку файлов и сценарии работы с почтовыми вложениями</li>
+            <li>Развернуть решение на Linux/VPS в Docker, настроить переменные окружения, логи и диагностику</li>
+            <li>Подготовить понятное описание процесса, инструкции и основу для дальнейшей поддержки</li>
+        </ul>
+    </div>
 
-                <article class="card stack">
-                    <h2>Стек</h2>
-                    <div class="tags">
-                        <span>n8n</span>
-                        <span>Java</span>
-                        <span>Android</span>
-                        <span>API</span>
-                        <span>PostgreSQL</span>
-                        <span>Docker</span>
-                        <span>AI</span>
-                    </div>
-                </article>
-            </section>
+    <div class="section">
+        <h2>Навыки</h2>
+        <div class="skills-group">
+            <strong>Автоматизация и интеграции:</strong> n8n, автоматизация бизнес-процессов, REST API, HTTP, webhooks, JSON, SMTP/IMAP, Telegram Bot API, API-интеграции
+        </div>
+        <div class="skills-group">
+            <strong>Данные и документы:</strong> SQL, JDBC, PostgreSQL, Supabase, модели данных, статусы процессов, генерация PDF через Gotenberg, обработка файлов
+        </div>
+        <div class="skills-group">
+            <strong>Разработка:</strong> Java, Kotlin, JavaScript/HTML/CSS, XML, Swing, пользовательские интерфейсы, внутренние инструменты
+        </div>
+        <div class="skills-group">
+            <strong>Инфраструктура:</strong> Docker, Docker Compose, Linux/VPS, Dokploy, Git, переменные окружения, логи, диагностика
+        </div>
+        <div class="skills-group">
+            <strong>Подход к разработке:</strong> декомпозиция задач, разделение ответственности, SOLID, понятная архитектура, обработка ошибок, повторные попытки, документация
+        </div>
+    </div>
 
-            <section class="card case" id="case">
-                <p class="eyebrow">Автоматизация ручного процесса приема заявок</p>
+    <div class="section">
+        <h2>Проекты</h2>
+        <ul>
+            <li><strong>Автоматизация обработки заказов на n8n</strong><br>
+            <a href="https://github.com/DenisGubernatorov/n8n-order-automation-case" class="project-link">Открыть технический кейс на GitHub</a><br>
+            Прототип для реальной бизнес-задачи: веб-форма → n8n → Supabase/PostgreSQL → генерация PDF через Gotenberg → SMTP/IMAP → обновление статуса заказа. В решении предусмотрены хранение состояния в БД, отдельная обработка статусов, retry/backoff и global error workflow.</li>
+            <li><strong>AI-хакатон Yandex Runtime Mobile — команда workAi</strong><br>
+            Android-приложение для знакомств с AI-функцией генерации айсбрейкеров. Реализовал на Jetpack Compose экран рекомендаций с карточками пользователей и отображением процента совпадения интересов.</li>
+            <li><strong>Telegram-бот для изучения английского языка</strong><br>
+            <a href="https://github.com/DenisGubernatorov/KotlinTelegramBot" class="project-link">Открыть репозиторий</a><br>
+            Интерактивные уроки и тесты. Kotlin, Coroutines, Retrofit, GitHub Actions и YAML для CI/CD.</li>
+        </ul>
+    </div>
 
-                <div class="case__grid">
-                    <div>
-                        <h3>Проблема</h3>
-                        <p>
-                            Процесс приёма заказов был полностью ручным: менеджер заполнял бумажные бланки заказов, а в
-                            конце дня данные переносились в Excel. На следующий день приходилось вручную искать товары
-                            по прайсам поставщиков и составлять заявки. Это приводило к потере времени, ошибкам при
-                            переносе данных и риску срыва сроков из-за человеческого фактора.
-                        </p>
-                    </div>
-                    <div>
-                        <h3>Решение</h3>
-                        <p>
-                            Я разработал и внедрил систему автоматизации на n8n. Решение оцифровало этап оформления и
-                            сохранения заказа:
-                        </p>
-                        <ul>
-                            <li><strong>Приём заявки:</strong> Данные мгновенно попадают в базу данных.</li>
-                            <li>
-                                <strong>Генерация документов:</strong> Система автоматически формирует договор в формате
-                                PDF с расчётом итоговой суммы.
-                            </li>
-                            <li>
-                                <strong>Коммуникация:</strong> Готовый договор отправляется на почту менеджеру
-                                автоматически.
-                            </li>
-                            <li>
-                                <strong>Замыкание цикла:</strong> При получении скана подписанного договора статус
-                                заказа в системе обновляется автоматически.
-                            </li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h3>Результат</h3>
-                        <p>
-                            Процесс стал полностью прозрачным и управляемым. Менеджер освободился от рутины по сведению
-                            данных и может сфокусироваться на продажах. Исключены ошибки при переносе информации, а
-                            скорость обработки заявки выросла в несколько раз. Бизнес получил стабильное и надёжное
-                            IT-решение, заложив фундамент для дальнейшей автоматизации формирования заказов поставщикам
-                            и отдела доставки.
-                        </p>
-                    </div>
-                </div>
-            </section>
+    <div class="section">
+        <h2>Как работаю</h2>
+        <ul>
+            <li>Разбираю процесс: роли пользователей, точки входа, данные, статусы и ожидаемый результат</li>
+            <li>Определяю состав первой версии, интеграции, риски и критерии проверки результата</li>
+            <li>Собираю решение, проверяю основные и ошибочные сценарии, настраиваю обработку сбоев</li>
+            <li>Передаю описание решения, инструкции и рекомендации по дальнейшему развитию</li>
+        </ul>
+    </div>
 
-            <section class="card contact" id="contact">
-                <h2>Контакты</h2>
-                <div class="contact__links">
-                    <p>8(999)523-35-05</p>
-                    <a href="https://t.me/dygubernatorov" target="_blank" rel="noreferrer">Telegram</a>
-                    <a href="mailto:dygubernatorov@yandex.ru">Email</a>
-                    <a
-                        href="https://max.ru/u/f9LHodD0cOIHS3mKz88qPfq2UY9y0cPsgy4HP1pfZJtN75lXE0uhNe1H9is"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        >MAX</a
-                    >
-                </div>
-            </section>
-        </main>
-    </body>
+    <div class="section">
+        <h2>Опыт работы</h2>
+        <p><strong>Институт проблем безопасности и анализа информации, Москва</strong><br>
+        <strong>Java-разработчик</strong> (август 2021 — настоящее время)</p>
+        <ul>
+            <li>Разработка и поддержка интерфейсной части прикладного приложения в группе общих технологий</li>
+            <li>Создание и развитие плагина для работы с данными: визуализация, управление структурами данных и пользовательские сценарии</li>
+            <li>Разработка мастера создания и настройки структур на основе метаданных таблиц БД</li>
+            <li>Создание отчётов с использованием HTML и JSON; сбор, обработка и передача информации на серверную сторону</li>
+        </ul>
+        <p><strong>Менеджер по развитию дилерской сети</strong><br>
+        Развитие и обучение дилеров в компаниях федерального и регионального уровня, работа с партнёрскими и коммерческими процессами.</p>
+    </div>
+
+    <div class="section">
+        <h2>Образование и обучение</h2>
+        <p><strong>Университет Zerocoder — «Автоматизация на n8n»</strong> (2026, 75 академических часов)<br>
+        n8n, Docker, VPS, Dokploy, Supabase, BPMN, API/JSON, webhooks, базы данных, формы, логи, обработка ошибок и мониторинг.<br>
+        <a href="https://github.com/DenisGubernatorov/n8n-order-automation-case/blob/main/certificates/certificate.png" class="project-link">Открыть сертификат</a></p>
+        <p><strong>Владимирский государственный университет им. Столетовых</strong><br>
+        Физико-математический факультет, преподаватель физики (1996–2001)</p>
+        <p><strong>СПТУ №33</strong><br>
+        Оператор ЭВМ, программист (1994–1996)</p>
+    </div>
+
+    <div class="section">
+        <h2>Формат сотрудничества</h2>
+        <p>Удалённо. Полная, частичная или проектная занятость. Возможна работа по этапам: исследование и проектирование → прототип → внедрение и сопровождение.</p>
+    </div>
+
+</div>
+</body>
 </html>
